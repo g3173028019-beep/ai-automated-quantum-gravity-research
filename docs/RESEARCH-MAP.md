@@ -213,4 +213,4 @@ The archive items are selected entry points into a wider corpus. Related source 
 
 ## Quantum geometry and the vacuum (78)
 
-- [78 · The shared-area vacuum](../papers/78-shared-area-vacuum/README.md) connects the dynamics of shared area to graviton collisions, material clocks and the release of stored energy.
+- [78 · The shared-area vacuum](../papers/78-shared-area-vacuum/README.md) connects graviton collisions and material clocks to the dynamics of shared area. Section 9 traces a common scattering history through two physical cuts and treats real and virtual soft gravitons together.

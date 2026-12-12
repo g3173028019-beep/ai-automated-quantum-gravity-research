@@ -942,6 +942,8 @@ The original four-field example, its one-scalar local completion, exact compact 
 
 **Proposal.** A single model of oriented area relates a change of microscopic connectivity to graviton scattering, material recoil and the time measured by a quantum clock. It compares the response of an isolated wave with that of a collision that can store energy and later release it.
 
+**Revised edition · 27 pages.** Section 9 identifies a spectral contribution shared by the two-particle and four-particle cuts. In the local photon model it bounds the coherent four-photon probability for opposite incident helicities. A separate calculation pairs soft graviton emission with the virtual correction to elastic scattering.
+
 **Scope.** The construction treats specified vacuum and finite-region sectors. General quantum evolution across arbitrary cuts and ultraviolet completeness of the full gravitational field remain open.
 
 **Related papers.** 53, 64, 74 and 75.
