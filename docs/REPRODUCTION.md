@@ -255,3 +255,9 @@ Run `./build.sh` from each selected paper directory with pdfLaTeX. Scope and ver
 - [75 · Same Linear Source, Different Nonlinear Response in Einstein–Wave-Map Theory](../papers/75-curved-target-source-timing/README.md) · [PDF](../papers/75-curved-target-source-timing/manuscript.pdf) · [TeX](../papers/75-curved-target-source-timing/main.tex) · [Verification](../papers/75-curved-target-source-timing/VERIFICATION.md)
 - [76 · Sharp Finite-Memory Laws for Quantum Einstein–Rosen Waves](../papers/76-einstein-rosen-finite-memory/README.md) · [PDF](../papers/76-einstein-rosen-finite-memory/manuscript.pdf) · [TeX](../papers/76-einstein-rosen-finite-memory/main.tex) · [Verification](../papers/76-einstein-rosen-finite-memory/VERIFICATION.md)
 - [77 · Absolute Interior-Spin Convergence on Lorentzian EPRL Edge Stars](../papers/77-lorentzian-eprl-edge-star-convergence/README.md) · [PDF](../papers/77-lorentzian-eprl-edge-star-convergence/manuscript.pdf) · [TeX](../papers/77-lorentzian-eprl-edge-star-convergence/main.tex) · [Verification](../papers/77-lorentzian-eprl-edge-star-convergence/VERIFICATION.md)
+
+## Building Paper 78
+
+Run `./build.sh` from [the paper directory](../papers/78-shared-area-vacuum/) with pdfLaTeX. The source includes all eleven sections.
+
+[PDF](../papers/78-shared-area-vacuum/manuscript.pdf) · [Standalone LaTeX source](../papers/78-shared-area-vacuum/main.tex) · [Verification](../papers/78-shared-area-vacuum/VERIFICATION.md)

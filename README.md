@@ -2,11 +2,11 @@
 
 ![Geometry, matter and quantum information — manuscripts, derivations and calculations](assets/research-banner.svg)
 
-**92 English manuscripts · 20 original research packets · 6 analytical Markdown manuscripts · 66 typeset analytical articles**
+**93 English manuscripts · 20 original research packets · 6 analytical Markdown manuscripts · 67 typeset analytical articles**
 
 Positive physical states for coupled fields, quantitative geometry–matter information protocols, exact finite constructions, and mathematical methods for reconstruction and quantum control.
 
-**[Browse all 92 manuscripts](docs/PAPER-INDEX.md) · [Explore the research map](docs/RESEARCH-MAP.md) · [Run a calculation](docs/REPRODUCTION.md) · [Workflow and credit](DECLARATIONS.md)**
+**[Browse all 93 manuscripts](docs/PAPER-INDEX.md) · [Explore the research map](docs/RESEARCH-MAP.md) · [Run a calculation](docs/REPRODUCTION.md) · [Workflow and credit](DECLARATIONS.md)**
 
 
 ## Start with a physics question
@@ -26,6 +26,7 @@ These routes connect the 20 original packets with the later analytical manuscrip
 
 | Paper | Result | Files |
 |---|---|---|
+| [78 · The shared-area vacuum](papers/78-shared-area-vacuum/README.md) | A single model of oriented area relates a change of microscopic connectivity to graviton scattering, material recoil and the time measured by a quantum clock. | [PDF](papers/78-shared-area-vacuum/manuscript.pdf) · [Standalone LaTeX source](papers/78-shared-area-vacuum/main.tex) · [Verification](papers/78-shared-area-vacuum/VERIFICATION.md) |
 | [77 · Absolute Interior-Spin Convergence on Lorentzian EPRL Edge Stars](papers/77-lorentzian-eprl-edge-star-convergence/README.md) | At fixed exterior colours the standard Lorentzian EPRL internal spin sum for a single edge star converges absolutely. Undamped all-colour rank separation survives generic nearby face weights; a symmetry-selected scalar isolates a possible standard-weight witness. | [PDF](papers/77-lorentzian-eprl-edge-star-convergence/manuscript.pdf) · [TeX](papers/77-lorentzian-eprl-edge-star-convergence/main.tex) · [Verification](papers/77-lorentzian-eprl-edge-star-convergence/VERIFICATION.md) |
 | [76 · Sharp Finite-Memory Laws for Quantum Einstein–Rosen Waves](papers/76-einstein-rosen-finite-memory/README.md) | A completely positive classical simulator attains the sharp universal total memory scaling in time and precision, with a matching lower bound allowing quantum memory. One fixed smooth physical state already requires memory dimension growing linearly in time at fixed small error. | [PDF](papers/76-einstein-rosen-finite-memory/manuscript.pdf) · [TeX](papers/76-einstein-rosen-finite-memory/main.tex) · [Verification](papers/76-einstein-rosen-finite-memory/VERIFICATION.md) |
 | [75 · Same Linear Source, Different Nonlinear Response in Einstein–Wave-Map Theory](papers/75-curved-target-source-timing/README.md) | In one fixed Einstein–wave-map theory, sources with the same free physical CCR label produce different graviton-assisted tree responses. A finite-width delay scan uniquely recovers an oriented target curvature-gradient profile; field and conjugate momentum are both needed at the intermediate cut. | [PDF](papers/75-curved-target-source-timing/manuscript.pdf) · [TeX](papers/75-curved-target-source-timing/main.tex) · [Verification](papers/75-curved-target-source-timing/VERIFICATION.md) |

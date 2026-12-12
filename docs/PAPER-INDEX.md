@@ -2,9 +2,9 @@
 
 [Home](../README.md) · [Research map](RESEARCH-MAP.md) · [Reproduction](REPRODUCTION.md)
 
-The archive contains 92 items: 20 original research packets, six later analytical Markdown manuscripts and 66 typeset analytical articles. The original packets contain coupled-field state-existence proofs, quantitative geometry–matter information protocols, finite algebra and geometry results, moment/reconstruction methods, boundary calibrations and a descriptive research-process study. Each entry identifies the result, the objects it concerns and the evidence supporting it.
+The archive contains 93 items: 20 original research packets, six later analytical Markdown manuscripts and 67 typeset analytical articles. The original packets contain coupled-field state-existence proofs, quantitative geometry–matter information protocols, finite algebra and geometry results, moment/reconstruction methods, boundary calibrations and a descriptive research-process study. Each entry identifies the result, the objects it concerns and the evidence supporting it.
 
-Numbering follows delivery order: 01–20 retain their original packet numbers; 21–77 continue the numbered sequence. The separately counted companions do not replace the original papers or renumber the sequence. These labels do not rank importance, enumerate the whole research corpus or imply a common model. Papers 01 and 02 are versioned revisions; merged source drafts are not additional papers. [History](../HISTORY.md) records editions, and [Declarations](../DECLARATIONS.md) records workflow and unresolved attribution.
+Numbering follows delivery order: 01–20 retain their original packet numbers; 21–78 continue the numbered sequence. The separately counted companions do not replace the original papers or renumber the sequence. These labels do not rank importance, enumerate the whole research corpus or imply a common model. Papers 01 and 02 are versioned revisions; merged source drafts are not additional papers. [History](../HISTORY.md) records editions, and [Declarations](../DECLARATIONS.md) records workflow and unresolved attribution.
 
 ## 01. Real projection recovery
 
@@ -935,3 +935,15 @@ The original four-field example, its one-scalar local completion, exact compact 
 **Related:** 38, 69.
 
 [77 · Absolute Interior-Spin Convergence on Lorentzian EPRL Edge Stars](../papers/77-lorentzian-eprl-edge-star-convergence/README.md) · [PDF](../papers/77-lorentzian-eprl-edge-star-convergence/manuscript.pdf) · [TeX](../papers/77-lorentzian-eprl-edge-star-convergence/main.tex) · [Verification](../papers/77-lorentzian-eprl-edge-star-convergence/VERIFICATION.md)
+
+## 78. The shared-area vacuum
+
+*A candidate dynamics for quantum geometry in four dimensions*
+
+**Proposal.** A single model of oriented area relates a change of microscopic connectivity to graviton scattering, material recoil and the time measured by a quantum clock. It compares the response of an isolated wave with that of a collision that can store energy and later release it.
+
+**Scope.** The construction treats specified vacuum and finite-region sectors. General quantum evolution across arbitrary cuts and ultraviolet completeness of the full gravitational field remain open.
+
+**Related papers.** 53, 64, 74 and 75.
+
+[78 · The shared-area vacuum](../papers/78-shared-area-vacuum/README.md) · [PDF](../papers/78-shared-area-vacuum/manuscript.pdf) · [Standalone LaTeX source](../papers/78-shared-area-vacuum/main.tex) · [Verification](../papers/78-shared-area-vacuum/VERIFICATION.md)
