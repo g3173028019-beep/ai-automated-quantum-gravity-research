@@ -936,16 +936,18 @@ The original four-field example, its one-scalar local completion, exact compact 
 
 [77 · Absolute Interior-Spin Convergence on Lorentzian EPRL Edge Stars](../papers/77-lorentzian-eprl-edge-star-convergence/README.md) · [PDF](../papers/77-lorentzian-eprl-edge-star-convergence/manuscript.pdf) · [TeX](../papers/77-lorentzian-eprl-edge-star-convergence/main.tex) · [Verification](../papers/77-lorentzian-eprl-edge-star-convergence/VERIFICATION.md)
 
-## 78. The shared-area vacuum
+<a id="78-the-shared-area-vacuum"></a>
 
-*A candidate dynamics for quantum geometry in four dimensions*
+## 78. A shared-area model of gravitational scattering and recoil
 
-**Proposal.** A single model of oriented area relates a change of microscopic connectivity to graviton scattering, material recoil and the time measured by a quantum clock. It compares the response of an isolated wave with that of a collision that can store energy and later release it.
+*Vacuum response, temporary binding and a quantum clock*
 
-**Revised edition · 27 pages.** Section 9 identifies a spectral contribution shared by the two-particle and four-particle cuts. In the local photon model it bounds the coherent four-photon probability for opposite incident helicities. A separate calculation pairs soft graviton emission with the virtual correction to elastic scattering.
+**Proposal.** Two gravitational waves can temporarily store energy by changing how the ends of a shared area connect. The model relates the probability of exciting a clock to the spectrum of emitted gravitons.
 
-**Scope.** The construction treats specified vacuum and finite-region sectors. General quantum evolution across arbitrary cuts and ultraviolet completeness of the full gravitational field remain open.
+**Predictions · 27 pages.** Section 10 derives a ratio that cancels the unknown resonance lifetime for matched measurements. Sections 11–12 test the interaction with a neutral vector probe. Under the stated assumptions, the crossed logarithmic coefficients give a ratio of 15/19.
+
+**Scope.** The construction assumes a finite transverse area and an ordered Einstein regime. The paper gives a nonperturbative evolution for specified finite regions. Full crossing after iteration and ultraviolet completeness of the gravitational field remain open.
 
 **Related papers.** 53, 64, 74 and 75.
 
-[78 · The shared-area vacuum](../papers/78-shared-area-vacuum/README.md) · [PDF](../papers/78-shared-area-vacuum/manuscript.pdf) · [Standalone LaTeX source](../papers/78-shared-area-vacuum/main.tex) · [Verification](../papers/78-shared-area-vacuum/VERIFICATION.md)
+[78 · A shared-area model of gravitational scattering and recoil](../papers/78-shared-area-vacuum/README.md) · [PDF](../papers/78-shared-area-vacuum/manuscript.pdf) · [Standalone LaTeX source](../papers/78-shared-area-vacuum/main.tex) · [Verification](../papers/78-shared-area-vacuum/VERIFICATION.md)

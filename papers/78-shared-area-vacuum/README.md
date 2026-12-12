@@ -1,20 +1,24 @@
-# The shared-area vacuum
+# A shared-area model of gravitational scattering and recoil
 
-*A candidate dynamics for quantum geometry in four dimensions*
+*Vacuum response, temporary binding and a quantum clock*
 
-York quantum-geometry research · 12 December 2026 · Revised edition · 27 pages
+York Quantum Geometry Project · 12 December 2026 · Paper 78 · 27 pages
 
 [PDF](manuscript.pdf) · [Standalone LaTeX source](main.tex) · [Verification](VERIFICATION.md)
 
-How can two incoming gravitational waves change the way neighboring regions share area? The proposal gives the colliding pair a common rest frame and uses the work delivered by the waves to trigger a change of partners. It connects this event to a measurable clock response and to the radiation released after temporary storage.
+Two gravitational waves can temporarily store energy by changing how the ends of a shared area connect. The model relates the probability of exciting a clock to the spectrum of emitted gravitons. In the proposed experiment the same stress drives both signals. Their ratio removes the unknown lifetime of a narrow resonance when the two measurements use matched frequencies and the same hard channel.
 
-## Reading the revised edition
+## Reading guide
 
-- **Pages 2–11.** How the two ends of a shared area respond at short distances and how an incoming pair can initiate a change.
-- **Pages 13–16.** How the internal mass enters the York volume and how a clock records the delay before radiation escapes.
-- **Pages 17–22.** Why iterating one scattering channel misses a logarithm, and how the same intermediate history appears in two physical cuts. For the local photon interaction, page 21 gives a lower bound on the coherent four-photon probability at large angular momentum. Page 22 relates soft graviton emission to the corresponding change in elastic probability.
-- **Pages 26–27.** What the model establishes and which physical assumptions it still needs.
+| Pages | Question |
+| --- | --- |
+| 1–6 | How can a pair of waves initiate a change that a single plane wave cannot? |
+| 7–10 | When do two connections share a quantum state space with finite relative vacuum energy? |
+| 11–16 | How do matter and the waves couple to the same interaction, and how does its mass enter the York volume? |
+| 17–18 | What do a clock excitation and an emitted graviton measure about temporary binding? |
+| 19–24 | How does a neutral vector probe constrain the interaction? Which crossed logarithm does the first iteration miss? |
+| 25–27 | Which predictions depend on the preparation and the choice of physical reference? |
 
-The construction treats specified vacuum and finite-region sectors. General quantum evolution across arbitrary cuts and ultraviolet completeness of the full gravitational field remain open.
+The construction assumes a finite transverse area and an ordered Einstein regime. The paper gives a nonperturbative evolution for specified finite regions. Full crossing after iteration and ultraviolet completeness of the gravitational field remain open.
 
 [Paper index](../../docs/PAPER-INDEX.md) · [Research workflow and credit](../../DECLARATIONS.md)

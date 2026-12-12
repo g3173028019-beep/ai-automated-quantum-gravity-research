@@ -210,6 +210,6 @@ Each paper separates its derivation, internal proof checks and open extensions.
 - [Paper 76 verification](papers/76-einstein-rosen-finite-memory/VERIFICATION.md)
 - [Paper 77 verification](papers/77-lorentzian-eprl-edge-star-convergence/VERIFICATION.md)
 
-## Paper 78 · Shared-area vacuum
+## Paper 78 · A shared-area model of gravitational scattering and recoil
 
 [Release checks and scope](papers/78-shared-area-vacuum/VERIFICATION.md) for the proposed dynamics of oriented area.

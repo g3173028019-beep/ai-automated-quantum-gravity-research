@@ -213,4 +213,4 @@ The archive items are selected entry points into a wider corpus. Related source 
 
 ## Quantum geometry and the vacuum (78)
 
-- [78 · The shared-area vacuum](../papers/78-shared-area-vacuum/README.md) connects graviton collisions and material clocks to the dynamics of shared area. Section 9 traces a common scattering history through two physical cuts and treats real and virtual soft gravitons together.
+- [78 · A shared-area model of gravitational scattering and recoil](../papers/78-shared-area-vacuum/README.md) connects temporary binding to a clock and graviton measurement in Section 10. Sections 11–12 test the same proposal against crossed matter scattering and soft radiation.
