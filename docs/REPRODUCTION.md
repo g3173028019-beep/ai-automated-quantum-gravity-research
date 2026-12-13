@@ -258,6 +258,6 @@ Run `./build.sh` from each selected paper directory with pdfLaTeX. Scope and ver
 
 ## Building Paper 78
 
-Run `./build.sh` from [the paper directory](../papers/78-shared-area-vacuum/) with pdfLaTeX. The standalone source includes all 13 sections and 12 references.
+Run `./build.sh` from [the paper directory](../papers/78-shared-area-vacuum/) with pdfLaTeX. The standalone source includes all 14 sections and 14 references.
 
 [PDF](../papers/78-shared-area-vacuum/manuscript.pdf) · [Standalone LaTeX source](../papers/78-shared-area-vacuum/main.tex) · [Verification](../papers/78-shared-area-vacuum/VERIFICATION.md)

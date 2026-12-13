@@ -26,7 +26,7 @@
 \title{A shared-area model of gravitational\\scattering and recoil\\[4pt]
 \large Vacuum response, temporary binding and a quantum clock}
 \author{York Quantum Geometry Project}
-\date{12 December 2026}
+\date{13 December 2026}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -44,7 +44,9 @@ York volume and emits radiation. In the narrow-line regime, comparing
 one graviton with one quantum of the clock eliminates the unknown lifetime.
 Crossing a neutral spin-one probe then rules out the simplest continuation
 of the measured scalar residue. We give a tensor completion and a separate
-test of it in the first loop. The construction has a nonperturbative
+test of it in the first loop. For a single radial radiation channel
+we bound the relative arrival-time spread needed to recover a
+complete singlet record. The construction has a nonperturbative
 finite-region evolution. Its extension to unrestricted gravitational
 scattering remains open.
 \end{abstract}
@@ -2124,6 +2126,104 @@ terms. This check assumes a soft band with
 negligible total recoil and no rapid change
 of the hard amplitude across it. It does not
 justify removal of every infrared reference.
+\section{Spatial and temporal records of an encounter}\label{core:records}
+
+A change of partners can redistribute momentum in space.
+If the new region also stores internal information, releasing
+that information imposes a second constraint on the outgoing wave.
+
+\paragraph{A resolved split.}
+Consider neutral massive patches of fixed transverse area, with
+positive light-front momentum shares $x_i$ summing to one.
+Let $R$ be one quarter of the transverse second moment of the
+normalized momentum density. At a split of a patch of share $x$,
+keep the center and traceless quadrupole fixed. Its daughters can
+do this by converting intrinsic anisotropy into orbital motion.
+If each patch has the same positive covariance determinant, the
+increase in the effective covariance of the parent is $\lambda I$
+with $\lambda\ge0$. The change in the squared radius is
+\[
+                \Delta R=x\lambda/2 .
+\]
+It is strictly positive for separated daughters. Recombination
+reverses the shift. This is a prediction for the conditioned
+transition, even when the total charge and quadrupole agree.
+
+There is a positive squared-mass realization with no imposed maximum
+number of patches. It uses a positive lower mass $m_0$ per patch,
+bounded local incidence and bounded split strengths. For a state
+of finite mean squared mass $E_2$ the occupation satisfies
+$\Pr(n>K)\le E_2/[m_0^2(K+1)^2]$. The estimate follows from
+$\sum_i x_i^{-1}\ge n^2$ and positivity of the interaction.
+It places no mass threshold on the free graviton.
+
+\paragraph{One channel for the full record.}
+Suppose the $D_n$ orthogonal singlets counted in Section~2 are
+released at the same total rest energy $M_n$ into identical massless
+bosons. Allow every multiplicity, but only one angular profile at
+each set of energies, with no independent species label. Let $T_E$
+measure the relative spread of arrival times weighted by the emitted
+energies, with the common time origin removed. Take the equal-weight mean over outputs. With
+$A_n=16\pi G^2M_n^2$ and the calibration of Section~2, we obtain
+\begin{equation}
+  \liminf_{n\to\infty}
+   \frac{\sqrt{\overline{T_E^2}}}{G^2M_n^3}\ge 24 .
+  \label{core:duration}
+\end{equation}
+The key count is the number of independent symmetric radial
+wavefunctions below a given timing cost. On the enlarged energy
+simplex the count through $M_n^2T_E^2\le h(h-1)$ in the spectral
+sense is the integer partition number $p(h)$. Its logarithm is at
+most $\pi\sqrt{2h/3}$. This gives the coefficient in
+(\ref{core:duration}) because $\log D_n\sim4\pi GM_n^2$.
+The estimate concerns the duration of a record accessible to
+this analyzer. It does not determine a black hole's lifetime.
+Additional angular channels can carry information independently.
+
+\subsection*{Two tests of a common dynamics}
+
+A coincidence measurement can test what information a proposed
+connection retains. In the four-site paired-cap example
+of~\cite{paired51}, two normalized spin-one readings have means
+$1/3$ and joint mean $-3/5$. A pair of independent draws would
+give $1/9$. A more selective test uses a terminal Wilson insertion
+on the same path. For level $k$ and $r=k+2$, the unconditioned
+spin-one ratio obeys
+$\log r\,(Z_{r,W_1}/Z_r+1)\to4$~\cite{terminal51}.
+These values calibrate a preparation. They do not identify the
+level with incident energy or fix the degeneracies in a closed
+vacuum loop.
+
+The clock tests an ambiguity that angular probabilities cannot
+resolve. Let $S$ denote the scattering matrix at mass $m$, and
+let $\Pi$ be the integrated spatial stress trace. With a conserved
+total stress, asymptotically massless packets, a common centroid
+reference and convergent first moments, the pressure deficit and
+the scattering delay are related on those packets by
+\begin{equation}
+  \int (H-\Pi(t))\,\dd t
+       =-i m S^\dagger\partial_m S .
+  \label{core:pressuresum}
+\end{equation}
+Indeed the derivative of the first spatial moment of momentum
+density is $\Pi$. The difference of its incoming and outgoing
+intercepts gives (\ref{core:pressuresum}).
+A phase $e^{ip(s)}$ common to all participating outputs at
+$s=m^2$ leaves their relative probabilities unchanged, yet shifts
+the right side by $2s p'(s)I$. A calibration removes this change
+only if the same reference also enters the apparatus.
+
+This distinction matters for a proposed finite-coupling extension.
+For a smooth gapless spectrum one can replace the Einstein forward
+factor $1/x$ by an integrable power $x^{-1+\delta}$, where
+$x=-t/s$ and $\delta>0$. The angular integral then exists.
+In the example the weak-coupling limit recovers the tree tensor at
+fixed nonzero invariants. At fixed coupling and angle the ratio of
+the modified Einstein term to its tree value instead falls as a
+positive power of $s$ toward zero energy. This choice still needs
+a physical infrared calibration. Its weak limit alone cannot
+supply the measured loop coefficients of Section~\ref{core:loop}.
+
 \section{Discussion}
 \label{core:conclusions}
 
@@ -2157,6 +2257,12 @@ of the first matter logarithm is proportional to $C_{ff}^2$.
 A comparison of this logarithm with the pole measurement can
 therefore test a real part of the dynamics which a width alone
 cannot determine.
+
+The two measurements in Section~\ref{core:records} also answer
+different questions. An unchanged quadrupole can hide a spatially
+resolved split. An entropy count can allow many records while a
+single outgoing profile takes a long time to distinguish them.
+Neither observation specifies which configurations form in collapse.
 
 \subsection*{Scope of the construction}
 
@@ -2196,7 +2302,8 @@ This paper presents a theoretical construction of the York Quantum
 Geometry Project. The manuscript was prepared with OpenAI Codex.
 Two exchanges with Gemini Neon contributed to the treatment of
 overlapping spectral contributions and the distinction between
-emission and the inclusive optical sum. The results are analytical
+emission and the inclusive optical sum. The December 13 revision also draws on the parallel QG78 analyses of
+coherent returns, pressure and crossed scattering. The results are analytical
 and the stated experiments are predictions of the model.
 \clearpage
 \phantomsection\addcontentsline{toc}{section}{References}
@@ -2214,5 +2321,13 @@ and the stated experiments are predictions of the model.
 \bibitem{r260714230} Justin Berman, Simon Caron-Huot, Aditi V. Chandra, Henriette Elvang, Aidan Herderschee, Loki L. Lin and Roger Morales, Gravitational Effective Theories with Maximal Supersymmetry and a Peculiar Parity (2026). \href{https://arxiv.org/abs/2607.14230}{arXiv:2607.14230}.
 \bibitem{r220300696} Yu-tin Huang and Grant N. Remmen, UV-Complete Gravity Amplitudes and the Triple Product (2022). \href{https://arxiv.org/abs/2203.00696}{arXiv:2203.00696}.
 \bibitem{rs1337301801215} Barry Simon, Tosio Kato's work on non-relativistic quantum mechanics, Part 2, \emph{Bulletin of Mathematical Sciences} \textbf{09}, 1950005 (2019). \href{https://doi.org/10.1007/s13373-018-0121-5}{doi:10.1007/s13373-018-0121-5}.
+\bibitem{paired51} \emph{Singular semiclassical sewing for paired-cap
+Witten--Reshetikhin--Turaev invariants}, Paper 51, angular observables and
+four-site normalization.
+\href{https://github.com/g3173028019-beep/ai-automated-quantum-gravity-research/tree/2688910ecd8d5ce0391b85819e259b5cc113aa76/papers/51-singular-wrt-semiclassical-sewing}{Versioned manuscript and source}.
+\bibitem{terminal51} \emph{An ungated centered Wilson law for paired-cap
+WRT sewing}, Paper 51B, terminal Wilson coefficient.
+\href{https://github.com/g3173028019-beep/ai-automated-quantum-gravity-research/tree/2688910ecd8d5ce0391b85819e259b5cc113aa76/papers/51b-wrt-ungated-wilson}{Versioned manuscript and source}.
+
 \end{thebibliography}
 \end{document}

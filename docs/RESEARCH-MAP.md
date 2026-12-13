@@ -213,4 +213,4 @@ The archive items are selected entry points into a wider corpus. Related source 
 
 ## Quantum geometry and the vacuum (78)
 
-- [78 · A shared-area model of gravitational scattering and recoil](../papers/78-shared-area-vacuum/README.md) connects temporary binding to a clock and graviton measurement in Section 10. Sections 11–12 test the same proposal against crossed matter scattering and soft radiation.
+- [78 · A shared-area model of gravitational scattering and recoil](../papers/78-shared-area-vacuum/README.md) connects temporary binding to a clock and graviton measurement in Section 10. Sections 11–12 test the same proposal against crossed matter scattering and soft radiation. Section 13 connects a split to its radius shift, bounds the duration of a one-profile outgoing record and uses the paired-cap tests of Papers 51 and 51B.
