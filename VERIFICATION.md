@@ -212,4 +212,4 @@ Each paper separates its derivation, internal proof checks and open extensions.
 
 ## Paper 78 · A shared-area model of gravitational scattering and recoil
 
-[Release checks and scope](papers/78-shared-area-vacuum/VERIFICATION.md) for the 13 December edition on shared area, scattering and the timing of a complete outgoing record.
+[Release checks and scope](papers/78-shared-area-vacuum/VERIFICATION.md) for the 14 December edition on shared area, scattering and the conditions for recovering a quantum record.

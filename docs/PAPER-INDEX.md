@@ -944,11 +944,13 @@ The original four-field example, its one-scalar local completion, exact compact 
 
 **Proposal.** Two gravitational waves can temporarily store energy by changing how the ends of a shared area connect. The model relates the probability of exciting a clock to the spectrum of emitted gravitons.
 
-**13 December 2026 · 28 pages.** Section 10 derives a ratio that cancels the unknown resonance lifetime for matched measurements. Sections 11–12 test the interaction with a neutral vector probe. Under the stated assumptions, the crossed logarithmic coefficients give a ratio of 15/19.
+**14 December 2026 · 30 pages.** Section 10 derives a ratio that cancels the unknown resonance lifetime for matched measurements. Sections 11–12 test the interaction with a neutral vector probe. Under the stated assumptions, the crossed logarithmic coefficients give a ratio of 15/19.
 
 **Scope.** The construction assumes a finite transverse area and an ordered Einstein regime. The paper gives a nonperturbative evolution for specified finite regions. Full crossing after iteration and ultraviolet completeness of the gravitational field remain open.
 
 **Spatial and temporal records.** Section 13 gives the sign of the conditional radius shift, the single-profile information bound and the clock test for a common scattering phase. The joint angular and terminal Wilson measurements use [51](../papers/51-singular-wrt-semiclassical-sewing/README.md) and [51B](../papers/51b-wrt-ungated-wilson/README.md) as calibration targets.
+
+**What a detector measures.** A logarithmic forward factor preserves the Einstein tree at fixed noncollinear angle in the stated small-coupling regime. Two ordered metric pulses measure a connected contribution from hard scattering. In a separate dust-collapse comparison a weak exterior scalar input remains recoverable on a trapped material cut. The escaping scalar field can carry arbitrarily little of this record at linear order.
 
 **Related papers.** 51, 51B, 53, 64, 74 and 75.
 
