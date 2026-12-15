@@ -212,4 +212,4 @@ Each paper separates its derivation, internal proof checks and open extensions.
 
 ## Paper 78 · Scattering, recoil and quantum records in shared-area gravity
 
-[Release checks and scope](papers/78-shared-area-vacuum/VERIFICATION.md) for the 15 December 2026 revision, including the distinction between a timed receiver in the two-field model and recovery after gravitational trapping.
+[Release checks and scope](papers/78-shared-area-vacuum/VERIFICATION.md) for the fourth SAQG edition of 15 December 2026. Check the propagation law and apparatus assumed in each timing test. A timed receiver in the two-field model and recovery after gravitational trapping require different inputs.

@@ -940,9 +940,11 @@ The original four-field example, its one-scalar local completion, exact compact 
 
 ## 78. Scattering, recoil and quantum records in shared-area gravity
 
-**15 December 2026 · 43 pages** · [Previous 30-page edition](https://github.com/g3173028019-beep/ai-automated-quantum-gravity-research/blob/0af433e022bc15724416f824bc0ea5dff4c2a29d/papers/78-shared-area-vacuum/manuscript.pdf)
+**15 December 2026 · Fourth SAQG edition · 47 pages** · [Previous 43-page edition](https://github.com/g3173028019-beep/ai-automated-quantum-gravity-research/blob/5a1b88430bc82f0298d472c39d5ebc8a20d9eb45/papers/78-shared-area-vacuum/manuscript.pdf) · [30-page edition](https://github.com/g3173028019-beep/ai-automated-quantum-gravity-research/blob/0af433e022bc15724416f824bc0ea5dff4c2a29d/papers/78-shared-area-vacuum/manuscript.pdf)
 
 The proposed interaction can change which ends of an oriented area connect. On a narrow resonance, a matched comparison of clock excitation and graviton emission cancels the unknown lifetime. A neutral vector probe tests crossed contributions, with logarithmic ratio $15/19$ in the specified sector. The paired-cap measurements use [Paper 51](../papers/51-singular-wrt-semiclassical-sewing/README.md) and [Paper 51B](../papers/51b-wrt-ungated-wilson/README.md) as calibration targets.
+
+How soon can a local change be detected? With finite contacts (X5), the early response can be exponentially small in the passive macroscopic regime but remains present at nonzero spacing. Continuous transit inside a cell (X6) gives a strict front under separate assumptions. A later weak probe tests the change of the receiver’s mean stress after absorption.
 
 The information calculation separates a record on a material cut from the data available to a radiation detector. In a proposed two-field law, a receiver at the original exterior can collect a specified code in a time of order $M^3$ at fixed accuracy in microscopic units. This requires the stated preparation, a sufficiently weak coupling and access to the relevant field quadratures. The physical origin of an open route in general collapse, full crossing after iteration and ultraviolet completeness remain open.
 
