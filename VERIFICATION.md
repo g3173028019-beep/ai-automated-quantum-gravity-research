@@ -210,6 +210,6 @@ Each paper separates its derivation, internal proof checks and open extensions.
 - [Paper 76 verification](papers/76-einstein-rosen-finite-memory/VERIFICATION.md)
 - [Paper 77 verification](papers/77-lorentzian-eprl-edge-star-convergence/VERIFICATION.md)
 
-## Paper 78 · A shared-area model of gravitational scattering and recoil
+## Paper 78 · Scattering, recoil and quantum records in shared-area gravity
 
-[Release checks and scope](papers/78-shared-area-vacuum/VERIFICATION.md) for the 14 December edition on shared area, scattering and the conditions for recovering a quantum record.
+[Release checks and scope](papers/78-shared-area-vacuum/VERIFICATION.md) for the 15 December 2026 revision, including the distinction between a timed receiver in the two-field model and recovery after gravitational trapping.

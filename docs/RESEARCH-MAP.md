@@ -213,4 +213,4 @@ The archive items are selected entry points into a wider corpus. Related source 
 
 ## Quantum geometry and the vacuum (78)
 
-- [78 · A shared-area model of gravitational scattering and recoil](../papers/78-shared-area-vacuum/README.md) connects temporary binding to a clock and graviton measurement in Section 10. Sections 11–12 test the same proposal against crossed matter scattering and soft radiation. Section 13 uses the paired-cap calibrations of Papers 51 and 51B, relates a resolved split to a radius shift and bounds the duration of a one-profile record. It also gives a two-pulse scattering test and separates scalar radiation from a recoverable material record in a collapse model.
+- [78 · Scattering, recoil and quantum records in shared-area gravity](../papers/78-shared-area-vacuum/README.md) compares clock excitation and graviton emission, tests the crossed matter response and uses the paired-cap calibrations of Papers 51 and 51B. It asks which preparations and collection channels permit a stored quantum record to return to an exterior observer.

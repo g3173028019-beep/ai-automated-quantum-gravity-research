@@ -1,11 +1,14 @@
 # Scope and verification
 
-Section 10 states the experimental conditions for the clock and graviton comparison. Sections 11–12 distinguish the neutral vector probe from the internal index field and test the first iteration of the scattering operator. Section 13 covers spatial splitting, the duration of a complete radial record, pressure, two metric pulses and recovery on a material cut. Section 14 discusses the physical scope.
+The 15 December 2026 revision of [Paper 78](manuscript.pdf) is the 43-page overview of the shared-area proposal. Its [LaTeX source](main.tex) includes the bibliography. The [checksums](SHA256SUMS) identify the released source, PDF, build script and paper guides. To reproduce the document, run `./build.sh` with pdfLaTeX in this directory. The script replaces the local PDF, so retain the distributed file separately for byte comparison.
 
-For the 12 December edition, two AI-assisted editorial reviews examined selected formulas and their assumptions. Revisions clarify the clock frequency and detector conditions, selected-channel weights, vector multiplicity, drift convention and the distinction between mass and mass squared. These checks do not constitute independent scientific reproduction or external peer review.
+## Scientific checks for the reader
 
-The 14 December edition preserves the resolved split and single-channel duration arguments. The fixed-angle Einstein limit assumes a smooth gapless spectrum and sufficiently small fixed coupling. The two-pulse formula uses a specified field identification and successive time limits. The two-mode soft comparison and the scalar collapse experiment use separate preparations. The latter treats a scalar perturbation about zero background scalar with the stated order of the macroscopic and spatial-resolution limits.
+- **Clock and radiation.** Compare matched proper frequencies and aligned hard axes. Track the chosen channel, the accepted band and the branching weights through both measurements.
+- **Scattering.** Compare the neutral vector used as a probe with the internal index field. The logarithmic ratio $15/19$ tests specified crossed terms. The first iteration does not establish crossing of an unrestricted theory.
+- **Clocks and causal response.** Identify which gravitational branch supplies each clock and whether a material-coordinate operation is available to the proposed physical observer.
+- **Recovery.** The initial code, the accessible exterior fields and the treatment of support and recoil are part of the experiment. The proposed collection-time bound for the two-field model is conditional on those inputs.
 
-The standalone source was compiled with pdfLaTeX through latexmk and again with the supplied build script. The two builds agree in text, bookmarks and page rendering on all 30 pages. The release check covered citation and reference resolution, overfull boxes, internal destinations, blank pages and local file links. The checksums cover the source, PDF, script and paper notes. These are publication checks. The new analytical results have not been independently reproduced.
+The 12 December editorial reviews and the 14 December build comparisons belong to earlier editions. The [SAQG review guide](https://github.com/g3173028019-beep/SAQG/blob/main/docs/REVIEW.md) describes checks on the current material. The accompanying [Lean statements](https://github.com/g3173028019-beep/SAQG/tree/main/formal) have their own hypotheses. Compilation, internal derivation checks and formal verification of individual statements do not establish general quantum gravity or external peer review.
 
-[Manuscript](manuscript.pdf) · [Research workflow and credit](../../DECLARATIONS.md)
+[Reading guide](README.md) · [Research workflow and credit](../../DECLARATIONS.md)

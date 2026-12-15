@@ -258,6 +258,6 @@ Run `./build.sh` from each selected paper directory with pdfLaTeX. Scope and ver
 
 ## Building Paper 78
 
-Run `./build.sh` from [the paper directory](../papers/78-shared-area-vacuum/) with pdfLaTeX. The 14 December 2026 edition has 30 pages, 14 sections and 14 references. The source and bibliography are self-contained. The [release checksums](../papers/78-shared-area-vacuum/SHA256SUMS) identify the distributed files. PDF bytes can depend on the TeX installation.
+Run `./build.sh` from [the paper directory](../papers/78-shared-area-vacuum/) with pdfLaTeX. The 15 December 2026 edition has 43 pages. The source and bibliography are self-contained. The [release checksums](../papers/78-shared-area-vacuum/SHA256SUMS) identify the distributed files. PDF bytes can depend on the TeX installation.
 
 [PDF](../papers/78-shared-area-vacuum/manuscript.pdf) · [Standalone LaTeX source](../papers/78-shared-area-vacuum/main.tex) · [Verification](../papers/78-shared-area-vacuum/VERIFICATION.md)

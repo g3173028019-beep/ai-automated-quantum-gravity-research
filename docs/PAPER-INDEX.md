@@ -938,20 +938,16 @@ The original four-field example, its one-scalar local completion, exact compact 
 
 <a id="78-the-shared-area-vacuum"></a>
 
-## 78. A shared-area model of gravitational scattering and recoil
+## 78. Scattering, recoil and quantum records in shared-area gravity
 
-*Vacuum response, temporary binding and a quantum clock*
+**15 December 2026 · 43 pages** · [Previous 30-page edition](https://github.com/g3173028019-beep/ai-automated-quantum-gravity-research/blob/0af433e022bc15724416f824bc0ea5dff4c2a29d/papers/78-shared-area-vacuum/manuscript.pdf)
 
-**Proposal.** Two gravitational waves can temporarily store energy by changing how the ends of a shared area connect. The model relates the probability of exciting a clock to the spectrum of emitted gravitons.
+The proposed interaction can change which ends of an oriented area connect. On a narrow resonance, a matched comparison of clock excitation and graviton emission cancels the unknown lifetime. A neutral vector probe tests crossed contributions, with logarithmic ratio $15/19$ in the specified sector. The paired-cap measurements use [Paper 51](../papers/51-singular-wrt-semiclassical-sewing/README.md) and [Paper 51B](../papers/51b-wrt-ungated-wilson/README.md) as calibration targets.
 
-**14 December 2026 · 30 pages.** Section 10 derives a ratio that cancels the unknown resonance lifetime for matched measurements. Sections 11–12 test the interaction with a neutral vector probe. Under the stated assumptions, the crossed logarithmic coefficients give a ratio of 15/19.
+The information calculation separates a record on a material cut from the data available to a radiation detector. In a proposed two-field law, a receiver at the original exterior can collect a specified code in a time of order $M^3$ at fixed accuracy in microscopic units. This requires the stated preparation, a sufficiently weak coupling and access to the relevant field quadratures. The physical origin of an open route in general collapse, full crossing after iteration and ultraviolet completeness remain open.
 
-**Scope.** The construction assumes a finite transverse area and an ordered Einstein regime. The paper gives a nonperturbative evolution for specified finite regions. Full crossing after iteration and ultraviolet completeness of the gravitational field remain open.
-
-**Spatial and temporal records.** Section 13 gives the sign of the conditional radius shift, the single-profile information bound and the clock test for a common scattering phase. The joint angular and terminal Wilson measurements use [51](../papers/51-singular-wrt-semiclassical-sewing/README.md) and [51B](../papers/51b-wrt-ungated-wilson/README.md) as calibration targets.
-
-**What a detector measures.** A logarithmic forward factor preserves the Einstein tree at fixed noncollinear angle in the stated small-coupling regime. Two ordered metric pulses measure a connected contribution from hard scattering. In a separate dust-collapse comparison a weak exterior scalar input remains recoverable on a trapped material cut. The escaping scalar field can carry arbitrarily little of this record at linear order.
+The [SAQG collection](https://github.com/g3173028019-beep/SAQG) includes the technical theory and the separate studies of information recovery and scattering.
 
 **Related papers.** 51, 51B, 53, 64, 74 and 75.
 
-[78 · A shared-area model of gravitational scattering and recoil](../papers/78-shared-area-vacuum/README.md) · [PDF](../papers/78-shared-area-vacuum/manuscript.pdf) · [Standalone LaTeX source](../papers/78-shared-area-vacuum/main.tex) · [Verification](../papers/78-shared-area-vacuum/VERIFICATION.md)
+[78 · Scattering, recoil and quantum records in shared-area gravity](../papers/78-shared-area-vacuum/README.md) · [PDF](../papers/78-shared-area-vacuum/manuscript.pdf) · [Standalone LaTeX source](../papers/78-shared-area-vacuum/main.tex) · [Verification](../papers/78-shared-area-vacuum/VERIFICATION.md)

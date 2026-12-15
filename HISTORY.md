@@ -2,9 +2,11 @@
 
 [Home](README.md) · [Paper index](docs/PAPER-INDEX.md) · [Verification history](docs/VERIFICATION-HISTORY.md)
 
-The current collection contains 71 manuscripts: 20 original packets, six later analytical Markdown manuscripts, and forty-five typeset analytical articles. Historical research dates, manuscript assembly, private repository delivery and public disclosure are distinct provenance facts.
+The current collection contains 93 manuscripts, with 20 original packets, six later analytical Markdown manuscripts and 67 typeset analytical articles. Historical research dates, manuscript assembly, private repository delivery and public disclosure are distinct provenance facts.
 
 ## Scientific deliveries
+
+On 15 December 2026, [Paper 78](papers/78-shared-area-vacuum/README.md) was revised as *Scattering, recoil and quantum records in shared-area gravity*. This entry contains the public overview. The complementary studies appear in [SAQG](https://github.com/g3173028019-beep/SAQG). The [14 December edition](https://github.com/g3173028019-beep/ai-automated-quantum-gravity-research/blob/0af433e022bc15724416f824bc0ea5dff4c2a29d/papers/78-shared-area-vacuum/manuscript.pdf) is preserved. The manuscript count and numbering are unchanged by this revision.
 
 On 27 November 2026 (Beijing time), nine cross-cluster analytical manuscripts were added as Papers 52–60. Prior manuscripts and numbering are retained. See the [paper index](docs/PAPER-INDEX.md#52-relational-area-commutators-distinguish-matter-couplings-on-the-same-einstein-light-cone) for the release entries.
 
