@@ -6,6 +6,8 @@ The current collection contains 93 manuscripts, with 20 original packets, six la
 
 ## Scientific deliveries
 
+The [fifth SAQG edition](https://github.com/g3173028019-beep/SAQG/releases/tag/v2026.12.16.5) of 16 December 2026 recasts [Paper 78](papers/78-shared-area-vacuum/README.md) around the proposed Einstein limit. Its [fourth-edition predecessor](https://github.com/g3173028019-beep/ai-automated-quantum-gravity-research/blob/66c7ada3d05f46a983778e9ff6719713f3d98d9e/papers/78-shared-area-vacuum/manuscript.pdf) remains available. The manuscript count and paper number are unchanged.
+
 The [fourth SAQG edition](https://github.com/g3173028019-beep/SAQG/releases/tag/v2026.12.15.4) of 15 December 2026 updates the overview at [Paper 78](papers/78-shared-area-vacuum/README.md). It adds a comparison of local propagation laws, the reception of finite beams and a later gravitational probe. The [preceding 43-page overview](https://github.com/g3173028019-beep/ai-automated-quantum-gravity-research/blob/5a1b88430bc82f0298d472c39d5ebc8a20d9eb45/papers/78-shared-area-vacuum/manuscript.pdf) remains available. Only the overview is included here, under the existing number.
 
 On 15 December 2026, [Paper 78](papers/78-shared-area-vacuum/README.md) was revised as *Scattering, recoil and quantum records in shared-area gravity*. This entry contains the public overview. The complementary studies appear in [SAQG](https://github.com/g3173028019-beep/SAQG). The [14 December edition](https://github.com/g3173028019-beep/ai-automated-quantum-gravity-research/blob/0af433e022bc15724416f824bc0ea5dff4c2a29d/papers/78-shared-area-vacuum/manuscript.pdf) is preserved. The manuscript count and numbering are unchanged by this revision.

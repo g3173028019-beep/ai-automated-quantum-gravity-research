@@ -938,18 +938,12 @@ The original four-field example, its one-scalar local completion, exact compact 
 
 <a id="78-the-shared-area-vacuum"></a>
 
-## 78. Scattering, recoil and quantum records in shared-area gravity
+## 78. Shared-Area Quantum Gravity
 
-**15 December 2026 · Fourth SAQG edition · 47 pages** · [Previous 43-page edition](https://github.com/g3173028019-beep/ai-automated-quantum-gravity-research/blob/5a1b88430bc82f0298d472c39d5ebc8a20d9eb45/papers/78-shared-area-vacuum/manuscript.pdf) · [30-page edition](https://github.com/g3173028019-beep/ai-automated-quantum-gravity-research/blob/0af433e022bc15724416f824bc0ea5dff4c2a29d/papers/78-shared-area-vacuum/manuscript.pdf)
+**16 December 2026 · Fifth SAQG edition · 15 pages** · [Previous 47-page edition](https://github.com/g3173028019-beep/ai-automated-quantum-gravity-research/blob/66c7ada3d05f46a983778e9ff6719713f3d98d9e/papers/78-shared-area-vacuum/manuscript.pdf)
 
-The proposed interaction can change which ends of an oriented area connect. On a narrow resonance, a matched comparison of clock excitation and graviton emission cancels the unknown lifetime. A neutral vector probe tests crossed contributions, with logarithmic ratio $15/19$ in the specified sector. The paired-cap measurements use [Paper 51](../papers/51-singular-wrt-semiclassical-sewing/README.md) and [Paper 51B](../papers/51b-wrt-ungated-wilson/README.md) as calibration targets.
+Begin with the proposed equality in equation (1.2). A curvature-dependent virtual transition and the focusing of a light bundle give independent tests of the coefficient of the Einstein term. Section 3 identifies the quantum variables at a finite contact. Sections 4 and 5 explain what the vacuum and the normal-deformation algebra must supply. The final sections use the same proper parameters to predict a reflection resonance and an emission line, then examine what a distant receiver can recover.
 
-How soon can a local change be detected? With finite contacts (X5), the early response can be exponentially small in the passive macroscopic regime but remains present at nonzero spacing. Continuous transit inside a cell (X6) gives a strict front under separate assumptions. A later weak probe tests the change of the receiver’s mean stress after absorption.
+[Complete SAQG edition](https://github.com/g3173028019-beep/SAQG/releases/tag/v2026.12.16.5) · Related papers 51, 51B, 53, 64, 74 and 75.
 
-The information calculation separates a record on a material cut from the data available to a radiation detector. In a proposed two-field law, a receiver at the original exterior can collect a specified code in a time of order $M^3$ at fixed accuracy in microscopic units. This requires the stated preparation, a sufficiently weak coupling and access to the relevant field quadratures. The physical origin of an open route in general collapse, full crossing after iteration and ultraviolet completeness remain open.
-
-The [SAQG collection](https://github.com/g3173028019-beep/SAQG) includes the technical theory and the separate studies of information recovery and scattering.
-
-**Related papers.** 51, 51B, 53, 64, 74 and 75.
-
-[78 · Scattering, recoil and quantum records in shared-area gravity](../papers/78-shared-area-vacuum/README.md) · [PDF](../papers/78-shared-area-vacuum/manuscript.pdf) · [Standalone LaTeX source](../papers/78-shared-area-vacuum/main.tex) · [Verification](../papers/78-shared-area-vacuum/VERIFICATION.md)
+[78 · Shared-Area Quantum Gravity](../papers/78-shared-area-vacuum/README.md) · [PDF](../papers/78-shared-area-vacuum/manuscript.pdf) · [Standalone LaTeX](../papers/78-shared-area-vacuum/main.tex) · [Verification](../papers/78-shared-area-vacuum/VERIFICATION.md)

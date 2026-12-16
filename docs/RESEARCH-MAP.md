@@ -213,4 +213,4 @@ The archive items are selected entry points into a wider corpus. Related source 
 
 ## Quantum geometry and the vacuum (78)
 
-- [78 · Scattering, recoil and quantum records in shared-area gravity](../papers/78-shared-area-vacuum/README.md) compares clock excitation and graviton emission, tests the crossed matter response and uses the paired-cap calibrations of Papers 51 and 51B. It compares the propagation of a local change with a metric inferred independently from area data, then asks which preparations and collection channels permit a stored quantum record to return to an exterior observer.
+- [78 · Shared-Area Quantum Gravity](../papers/78-shared-area-vacuum/README.md) asks how a finite contact carries quantum geometry and how the stress of a source and the response of a vacuum could determine the same four-dimensional gravitational coupling. See the [technical and information papers](https://github.com/g3173028019-beep/SAQG/releases/tag/v2026.12.16.5).

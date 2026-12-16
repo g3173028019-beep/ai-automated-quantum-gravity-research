@@ -210,6 +210,6 @@ Each paper separates its derivation, internal proof checks and open extensions.
 - [Paper 76 verification](papers/76-einstein-rosen-finite-memory/VERIFICATION.md)
 - [Paper 77 verification](papers/77-lorentzian-eprl-edge-star-convergence/VERIFICATION.md)
 
-## Paper 78 · Scattering, recoil and quantum records in shared-area gravity
+## Paper 78 · Shared-Area Quantum Gravity
 
-[Release checks and scope](papers/78-shared-area-vacuum/VERIFICATION.md) for the fourth SAQG edition of 15 December 2026. Check the propagation law and apparatus assumed in each timing test. A timed receiver in the two-field model and recovery after gravitational trapping require different inputs.
+[Release checks and scope](papers/78-shared-area-vacuum/VERIFICATION.md) for the fifth SAQG edition, 16 December 2026. The PDF and source match the main framework repository. The gravitational result depends on the stated vacuum and dynamical assumptions.
