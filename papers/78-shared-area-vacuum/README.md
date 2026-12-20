@@ -1,13 +1,13 @@
-# Paper 78 · Shared-Area Quantum Gravity
+# Paper 78 · Shared-area quantum gravity
 
-*Quantum geometry at a junction and conditions for an Einstein limit*
+*From the quantum dynamics of a junction to a four-dimensional gravitational field*
 
-Fifth edition · 16 December 2026 · 15 pages
+Sixth edition, revised · 20 December 2026 · 16 pages
 
-[PDF](manuscript.pdf) · [Standalone LaTeX](main.tex) · [Verification](VERIFICATION.md) · [All three papers](https://github.com/g3173028019-beep/SAQG/releases/tag/v2026.12.16.5)
+[PDF](manuscript.pdf) · [Standalone LaTeX](main.tex) · [Verification](VERIFICATION.md) · [All three papers](https://github.com/g3173028019-beep/SAQG/releases/tag/v2026.12.20.6)
 
-Begin with the proposed equality in equation (1.2). A curvature-dependent virtual transition and the focusing of a light bundle give independent tests of the coefficient of the Einstein term. Section 3 identifies the quantum variables at a finite contact. Sections 4 and 5 explain what the vacuum and the normal-deformation algebra must supply. The final sections use the same proper parameters to predict a reflection resonance and an emission line, then examine what a distant receiver can recover.
+Section 1 gives finite-coupling evolution at a stationary junction. Sections 2–4 relate the work of an occupied guide to the normal charge and the four-dimensional field equation. Sections 5–8 compare shear absorption, pressure, pulse focusing and an independent clock. Sections 9–10 explain why the tested nonlinear extension fails and which predictions survive.
 
-The derivation is conditional on the microscopic vacuum weights and common normal evolution. General quantum metric dynamics and unrestricted ultraviolet completeness remain open.
+In the tested nonlinear extension, suppressing real production leaves a growing elastic graviton amplitude. The supported linear response survives. The finite-energy angular-momentum bound depends on dispersion and infrared assumptions. A complete nonlinear ultraviolet theory remains open.
 
-[Previous 47-page paper](https://github.com/g3173028019-beep/ai-automated-quantum-gravity-research/blob/66c7ada3d05f46a983778e9ff6719713f3d98d9e/papers/78-shared-area-vacuum/manuscript.pdf) · [Index](../../docs/PAPER-INDEX.md#78-the-shared-area-vacuum)
+[Previous 15-page edition](https://github.com/g3173028019-beep/ai-automated-quantum-gravity-research/blob/5f847419a51b9b4ac9ed9464e63d7c5bac92d65d/papers/78-shared-area-vacuum/manuscript.pdf) · [Index](../../docs/PAPER-INDEX.md#78-the-shared-area-vacuum)

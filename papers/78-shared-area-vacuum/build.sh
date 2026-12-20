@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 cd -- "$(dirname -- "${BASH_SOURCE[0]}")"
-export SOURCE_DATE_EPOCH="${SOURCE_DATE_EPOCH:-1797379200}"
+export SOURCE_DATE_EPOCH="${SOURCE_DATE_EPOCH:-1797724800}"
 export FORCE_SOURCE_DATE=1
 tmp="$(mktemp -d)"
 trap 'rm -rf "$tmp"' EXIT

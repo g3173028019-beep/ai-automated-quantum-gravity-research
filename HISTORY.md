@@ -6,6 +6,8 @@ The current collection contains 93 manuscripts, with 20 original packets, six la
 
 ## Scientific deliveries
 
+The [sixth SAQG edition](https://github.com/g3173028019-beep/SAQG/releases/tag/v2026.12.20.6) of 20 December 2026 revises [Paper 78](papers/78-shared-area-vacuum/README.md) around a single moving support, finite-coupling dynamics and a test of the nonlinear extension. The [fifth-edition PDF](https://github.com/g3173028019-beep/ai-automated-quantum-gravity-research/blob/5f847419a51b9b4ac9ed9464e63d7c5bac92d65d/papers/78-shared-area-vacuum/manuscript.pdf) remains available.
+
 The [fifth SAQG edition](https://github.com/g3173028019-beep/SAQG/releases/tag/v2026.12.16.5) of 16 December 2026 recasts [Paper 78](papers/78-shared-area-vacuum/README.md) around the proposed Einstein limit. Its [fourth-edition predecessor](https://github.com/g3173028019-beep/ai-automated-quantum-gravity-research/blob/66c7ada3d05f46a983778e9ff6719713f3d98d9e/papers/78-shared-area-vacuum/manuscript.pdf) remains available. The manuscript count and paper number are unchanged.
 
 The [fourth SAQG edition](https://github.com/g3173028019-beep/SAQG/releases/tag/v2026.12.15.4) of 15 December 2026 updates the overview at [Paper 78](papers/78-shared-area-vacuum/README.md). It adds a comparison of local propagation laws, the reception of finite beams and a later gravitational probe. The [preceding 43-page overview](https://github.com/g3173028019-beep/ai-automated-quantum-gravity-research/blob/5a1b88430bc82f0298d472c39d5ebc8a20d9eb45/papers/78-shared-area-vacuum/manuscript.pdf) remains available. Only the overview is included here, under the existing number.

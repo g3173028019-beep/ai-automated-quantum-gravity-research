@@ -258,6 +258,6 @@ Run `./build.sh` from each selected paper directory with pdfLaTeX. Scope and ver
 
 ## Building Paper 78
 
-Run `./build.sh` from [the paper directory](../papers/78-shared-area-vacuum/) with pdfLaTeX. The fifth SAQG edition of 16 December 2026 has 15 pages. The [release checksums](../papers/78-shared-area-vacuum/SHA256SUMS) identify the distributed files. PDF bytes can depend on the TeX installation.
+Run `./build.sh` from [the paper directory](../papers/78-shared-area-vacuum/) with pdfLaTeX. The sixth SAQG edition of 20 December 2026 has 16 pages. The [release checksums](../papers/78-shared-area-vacuum/SHA256SUMS) identify the distributed files. PDF bytes can depend on the TeX installation.
 
 [PDF](../papers/78-shared-area-vacuum/manuscript.pdf) · [Standalone LaTeX source](../papers/78-shared-area-vacuum/main.tex) · [Verification](../papers/78-shared-area-vacuum/VERIFICATION.md)

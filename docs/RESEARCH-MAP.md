@@ -213,4 +213,4 @@ The archive items are selected entry points into a wider corpus. Related source 
 
 ## Quantum geometry and the vacuum (78)
 
-- [78 · Shared-Area Quantum Gravity](../papers/78-shared-area-vacuum/README.md) asks how a finite contact carries quantum geometry and how the stress of a source and the response of a vacuum could determine the same four-dimensional gravitational coupling. See the [technical and information papers](https://github.com/g3173028019-beep/SAQG/releases/tag/v2026.12.16.5).
+- [78 · Shared-Area Quantum Gravity](../papers/78-shared-area-vacuum/README.md) follows quantum evolution at a shared contact to a conditional metric equation and tests its nonlinear extension with gravitons. See the [technical and information papers](https://github.com/g3173028019-beep/SAQG/releases/tag/v2026.12.20.6).

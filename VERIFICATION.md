@@ -212,4 +212,4 @@ Each paper separates its derivation, internal proof checks and open extensions.
 
 ## Paper 78 · Shared-Area Quantum Gravity
 
-[Release checks and scope](papers/78-shared-area-vacuum/VERIFICATION.md) for the fifth SAQG edition, 16 December 2026. The PDF and source match the main framework repository. The gravitational result depends on the stated vacuum and dynamical assumptions.
+[Release checks and scope](papers/78-shared-area-vacuum/VERIFICATION.md) for the sixth SAQG edition, 20 December 2026. The PDF and source match the main framework repository. The gravitational result depends on the stated vacuum and dynamical assumptions.
